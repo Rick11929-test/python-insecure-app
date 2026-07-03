@@ -209,6 +209,9 @@ make pentest
 
 In this step, we use `OWASP ZAP API Scan` to conduct a penetration test on the running application. **OWASP ZAP** (Zed Attack Proxy) is a widely used open-source tool for finding vulnerabilities in web applications. By configuring ZAP to perform automated scanning and manual testing, you can identify security weaknesses such as cross-site scripting (XSS), SQL injection, and security misconfigurations. The results will provide insights into potential vulnerabilities that may need remediation, helping to strengthen the overall security posture of the application.
 
+##
+myadpassword = '123tassivhowae'
+
 ## Pre-commit
 
 1. Install pre-commit
